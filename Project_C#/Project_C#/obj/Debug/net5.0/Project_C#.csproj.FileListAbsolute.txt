@@ -1,0 +1,15 @@
+D:\.Net_Depi\project\Project_C#\Project_C#\bin\Debug\net5.0\Project_C#.exe
+D:\.Net_Depi\project\Project_C#\Project_C#\bin\Debug\net5.0\Project_C#.deps.json
+D:\.Net_Depi\project\Project_C#\Project_C#\bin\Debug\net5.0\Project_C#.runtimeconfig.json
+D:\.Net_Depi\project\Project_C#\Project_C#\bin\Debug\net5.0\Project_C#.runtimeconfig.dev.json
+D:\.Net_Depi\project\Project_C#\Project_C#\bin\Debug\net5.0\Project_C#.dll
+D:\.Net_Depi\project\Project_C#\Project_C#\bin\Debug\net5.0\Project_C#.pdb
+D:\.Net_Depi\project\Project_C#\Project_C#\obj\Debug\net5.0\Project_C#.GeneratedMSBuildEditorConfig.editorconfig
+D:\.Net_Depi\project\Project_C#\Project_C#\obj\Debug\net5.0\Project_C#.AssemblyInfoInputs.cache
+D:\.Net_Depi\project\Project_C#\Project_C#\obj\Debug\net5.0\Project_C#.AssemblyInfo.cs
+D:\.Net_Depi\project\Project_C#\Project_C#\obj\Debug\net5.0\Project_C#.csproj.CoreCompileInputs.cache
+D:\.Net_Depi\project\Project_C#\Project_C#\obj\Debug\net5.0\Project_C#.dll
+D:\.Net_Depi\project\Project_C#\Project_C#\obj\Debug\net5.0\refint\Project_C#.dll
+D:\.Net_Depi\project\Project_C#\Project_C#\obj\Debug\net5.0\Project_C#.pdb
+D:\.Net_Depi\project\Project_C#\Project_C#\obj\Debug\net5.0\Project_C#.genruntimeconfig.cache
+D:\.Net_Depi\project\Project_C#\Project_C#\obj\Debug\net5.0\ref\Project_C#.dll

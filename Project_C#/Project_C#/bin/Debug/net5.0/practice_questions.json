@@ -1,0 +1,81 @@
+[
+  {
+    "Id": "11f7c15a-710a-4e83-bae3-c7789d61493f",
+    "Header": "OOP supports inheritance",
+    "Body": "C# supports single inheritance for classes.",
+    "Marks": 2,
+    "Answers": [
+      {
+        "Id": 1,
+        "Text": "True",
+        "IsCorrect": true
+      },
+      {
+        "Id": 2,
+        "Text": "False",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Id": "9e407b95-a97b-4220-beff-e53ef77e266f",
+    "Header": "Which keyword enables inheritance?",
+    "Body": "Pick the correct C# keyword.",
+    "Marks": 3,
+    "Answers": [
+      {
+        "Id": 10,
+        "Text": "extends",
+        "IsCorrect": false
+      },
+      {
+        "Id": 11,
+        "Text": ":",
+        "IsCorrect": true
+      },
+      {
+        "Id": 12,
+        "Text": "base",
+        "IsCorrect": false
+      },
+      {
+        "Id": 13,
+        "Text": "inherit",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Id": "1f1fd00f-b249-4c4b-a00a-287b867a45e6",
+    "Header": "Select all OOP pillars",
+    "Body": "",
+    "Marks": 5,
+    "Answers": [
+      {
+        "Id": 20,
+        "Text": "Encapsulation",
+        "IsCorrect": true
+      },
+      {
+        "Id": 21,
+        "Text": "Polymorphism",
+        "IsCorrect": true
+      },
+      {
+        "Id": 22,
+        "Text": "Abstraction",
+        "IsCorrect": true
+      },
+      {
+        "Id": 23,
+        "Text": "Virtualization",
+        "IsCorrect": false
+      },
+      {
+        "Id": 24,
+        "Text": "Inheritance",
+        "IsCorrect": true
+      }
+    ]
+  }
+]
